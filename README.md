@@ -17,10 +17,10 @@
 
 <br>
 <br>                             
-┃ <a href="https://soundcloud.com/astaron-eremita">SoundCloud</a>
 ┃ <a href="https://www.linkedin.com/in/murilonerdx/">Linkedin</a>
-┃ <a href="https://portfolio.n30config.com">Site Pessoal </a>
-┃ <a href="https://github.com/murilonerdx/my_goals/tree/main/certificacoes">Minhas certificações</a>┃
+┃ <a href="https://huggingface.co/arcana-foundation">Huggingface</a>
+┃ <a href="https://open.spotify.com/intl-pt/artist/45WCZtL1kYEeTvxeQT8JxO?si=KArm9sy8ROC6a-bi9vp_-A">Spotify Artist</a>
+┃ <a href="https://devxsoftware.com.br/">Enterprise</a>
 
 <hr/>
  <div  align="center">
@@ -31,10 +31,6 @@
 </div>
 <hr/>
 <img align="center" src="https://github.com/murilonerdx/murilonerdx/blob/output/github-contribution-grid-snake-dark.svg" alt="cobrinha"/>
-
-
-
-
 
 <p align="center">
 <a  align="center" href="https://dev.to/n30config"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="n30config" height="30" width="30" /></a>
