@@ -11,19 +11,9 @@
 </p>
 
 <div align="center">
-  🎯 Desenvolvedor Backend | Apaixonado por Tecnologia <br>
+  🎯 Software Engineer, passionate about technology, an admirer of the sky, and a lover of science. <br>
   💻 Stack: Java | Spring Boot | Kubernetes | Terraform | Docker 
 </div>
-
-
-<div  align="center">
-  <h2 >Skills</h2> 
-<span>🖥️ Backend Java</span>
-<span>🌐 API RESTful</span>
-<span>📈 CI/CD e Docker</span>
-<span>📚 Padrões de Design</h4span
-</div>
-
 
 <br>
 <br>                             
