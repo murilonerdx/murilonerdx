@@ -137,7 +137,7 @@ Senior Software Engineer based in **São Paulo, Brazil**, specialized in **Java 
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9](https://github.com/murilonerdx/LSMP/pull/9) in [murilonerdx/LSMP](https://github.com/murilonerdx/LSMP)
+1. 🎉 Merged PR [#1](https://github.com/murilonerdx/murilonerdx/pull/1) in [murilonerdx/murilonerdx](https://github.com/murilonerdx/murilonerdx)
 <!--END_SECTION:activity-->
 
 <p align="center">
