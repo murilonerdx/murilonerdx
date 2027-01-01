@@ -1,7 +1,5 @@
 <!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f4068,100:36bcf7&height=180&section=header&text=Murilo%20Pereira&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%26%20High%20Performance&descSize=16&descAlignY=58&animation=fadeIn" alt="Murilo Pereira" width="100%"/>
-</p>
+
 
 <p align="center">
   <a href="https://github.com/murilonerdx">
